@@ -33,7 +33,8 @@ To become a skilled Software Developer and contribute to real-world projects.
 
 ### 📫 Connect With Me
 - GitHub: [@kavyareddy838](https://github.com/kavyareddy838)
-- LinkedIn: Add your LinkedIn profile link here.
+- LinkedIn: www.linkedin.com/in/
+j-g-kavya-reddy-0035623b6
 
 ---
 ⭐ Thanks for visiting my profile!
