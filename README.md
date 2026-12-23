@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Kavyareddy! 👋
 
-<!--
-**kavyareddy838/kavyareddy838** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+### 👩‍💻 About Me
+- Passionate about Software Development and Problem Solving.
+- Learning Python, JavaScript, HTML and CSS.
+- Building practical projects to improve my coding skills.
+- Interested in learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+### 🚀 My Projects
+
+**1. Expense Tracker**
+- A web application to manage income and expenses.
+- Built using HTML, CSS and JavaScript.
+- [Live Demo](https://kavyareddy838.github.io/Expense-Tracker/)
+- [Source Code](https://github.com/kavyareddy838/Expense-Tracker)
+
+**2. Deadline Rescue**
+- A project built as part of my learning journey.
+- [View My GitHub Repositories](https://github.com/kavyareddy838?tab=repositories)
+
+### 🎯 Career Goal
+To become a skilled Software Developer and contribute to real-world projects.
+
+### 📫 Connect With Me
+- GitHub: [@kavyareddy838](https://github.com/kavyareddy838)
+- LinkedIn: Add your LinkedIn profile link here.
+
+---
+⭐ Thanks for visiting my profile!
